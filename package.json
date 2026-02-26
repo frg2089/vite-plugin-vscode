@@ -80,7 +80,7 @@
     "lodash.clonedeep": "^4.5.0",
     "lodash.merge": "^4.6.2",
     "node-html-parser": "^6.1.12",
-    "tsup": "7.2.0"
+    "tsup": "8.3.5"
   },
   "devDependencies": {
     "@commitlint/cli": "^18.4.4",
